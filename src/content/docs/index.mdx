@@ -1,0 +1,57 @@
+---
+title: KUTZ
+description: User manual for KUTZ, the slicer and sampler by Monkey Business Soundsystem.
+template: splash
+hero:
+  title: '<img class="hero-logo" src="/kutz-docs/kutz-logo.png" alt="KUTZ" width="800" height="208"><span class="hero-by"><img src="/kutz-docs/mbss-logo.png" alt="" width="320" height="197"><span class="hero-by-text">by <strong>Monkey Business Soundsystem</strong></span></span>'
+  tagline: A slicer with a sampler mode, built for chopping breaks. Cut a sample into up to 64 slices, play them from pads, keys or MIDI, and give them the ring of 90s hardware with cyclic stretch.
+  image:
+    html: '<img class="hero-shot" src="/kutz-docs/hero.webp" alt="The KUTZ window with a drum break cut into slices on the pads." width="1280" height="940">'
+  actions:
+    - text: Get started
+      link: /kutz-docs/getting-started/introduction/
+      icon: right-arrow
+    - text: Download
+      link: https://github.com/Antik79/kutz-releases/releases
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+<CardGrid>
+	<Card title="Slice it your way" icon="seti:audio">
+		At the transients, on a tempo grid from 1/4 to 1/32, or by hand. Up to 64 slices on four pad
+		banks, each with its own loop, pitch, gain, pan and choke group.
+	</Card>
+	<Card title="Slices or Keys" icon="random">
+		Every key its own slice, or one slice across the keyboard. Poly, mono or legato with glide and
+		8-voice unison.
+	</Card>
+	<Card title="Cyclic stretch" icon="rocket">
+		The metallic time-stretch of 90s samplers, live on every voice, with fit to tempo. Plus Vintage
+		mode for low-bit crunch.
+	</Card>
+	<Card title="Drag to modulate" icon="puzzle">
+		Two LFOs, both envelopes, velocity, random, aftertouch and four macros. Drag a chip onto any knob.
+	</Card>
+	<Card title="Dub-flavoured effects" icon="setting">
+		Crush, Tape, Dub delay, Spring and Glue, in any order. The Dub, Grit and Space macros bring them
+		in.
+	</Card>
+	<Card title="Everywhere you make music" icon="laptop">
+		VST3, CLAP, LV2 and a standalone app, on Linux and Windows. The sample is saved inside your
+		project.
+	</Card>
+</CardGrid>
+
+## Where to start
+
+<CardGrid>
+	<LinkCard title="Install KUTZ" description="Download, install on Linux or Windows, and load it in your DAW." href="/kutz-docs/getting-started/installation/" />
+	<LinkCard title="Your first beat" description="Five minutes from an empty KUTZ to a chopped, stretched and dubbed-out break." href="/kutz-docs/getting-started/first-beat/" />
+	<LinkCard title="Slicing modes" description="Transient, Grid or Manual: how KUTZ cuts a sample." href="/kutz-docs/slicing/slicing-modes/" />
+	<LinkCard title="Cyclic stretch" description="Time, Cycle, Transpose and fit to tempo." href="/kutz-docs/sound/cyclic-stretch/" />
+	<LinkCard title="Download KUTZ" description="Free, for Linux and Windows, from the releases page." href="https://github.com/Antik79/kutz-releases/releases" />
+	<LinkCard title="Support Monkey Business Soundsystem" description="Enjoying KUTZ? Visit mbss.be – donations are welcome." href="https://www.mbss.be" />
+</CardGrid>
