@@ -23,10 +23,16 @@ npm run build      # static site in dist/
 
 ## Retaking screenshots
 
-The screenshots show the editor at 100 % size (1280 × 940), rendered headless from the KUTZ test binary
-(the same way as its `[.screenshot]` UI test), with an original, synthesised drum loop
-(`kutz-demo-break_170bpm.wav`, no third-party audio). Crops of the panels are cut from those full-window
-shots with the positions in KUTZ's `Source/UI/Layout.h`.
+The screenshots show the editor at 100 % size (1280 × 940), rendered headless by a test in the KUTZ
+repository, with an original drum loop it synthesises (`break_170bpm.wav`, no third-party audio). One command
+retakes all of them, straight into this folder:
+
+```sh
+KZ_DOCS_SCREENS=<kutz-docs>/src/assets/screens ./build/debug/Tests/KutzTests "[.docs]"   # in the KUTZ repo
+```
+
+Each picture's state (selected slice, slicing mode, tab, switches) and crop is set in KUTZ's
+`Tests/DocsScreens.cpp`; add a new screenshot there.
 
 ## Custom domain
 
