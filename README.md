@@ -34,6 +34,11 @@ KZ_DOCS_SCREENS=<kutz-docs>/src/assets/screens ./build/debug/Tests/KutzTests "[.
 Each picture's state (selected slice, slicing mode, tab, switches) and crop is set in KUTZ's
 `Tests/DocsScreens.cpp`; add a new screenshot there.
 
+Two images live outside that folder; redo them too when KUTZ's look changes:
+
+- `public/hero.webp`, the front page's window: `main.png` saved as WebP (quality 85).
+- `public/kutz-bg.jpg`, the site background: KUTZ's `Resources/Images/kutz-background.jpg` at 1920 × 1433.
+
 ## Custom domain
 
 To serve the docs from your own domain: set `site` to the domain and remove `base` in `astro.config.mjs`,
