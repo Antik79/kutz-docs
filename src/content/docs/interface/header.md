@@ -1,6 +1,6 @@
 ---
 title: The header
-description: The KUTZ header bar — sample name and tempo, vintage mode, undo and redo, Load sample and the output meter.
+description: The KUTZ header bar — sample name and tempo, vintage mode, undo and redo, Load sample, Clip, the output meter and the settings menu.
 ---
 
 ![The KUTZ header.](../../../assets/screens/header.png)
@@ -9,7 +9,11 @@ From left to right:
 
 ## Logos
 
-The KUTZ word mark and the Monkey Business Soundsystem sticker.
+The KUTZ word mark and the Monkey Business Soundsystem sticker. When a newer KUTZ is out, a yellow tag at
+the foot of the word mark says so, for example "0.1.1 available": click it to open its download page (see
+[Updates](#updates)).
+
+![A newer version announced under the KUTZ word mark.](../../../assets/screens/header-update.png)
 
 ## Sample and tempo
 
@@ -39,8 +43,30 @@ Two arrows. Each is lit when there is something to undo or redo; hover to see wh
 Opens a file dialog for WAV, AIFF, FLAC and OGG files. Dropping a file anywhere on the window does the
 same.
 
+## Clip
+
+A soft clipper after the output level, off by default. When it is on, loud peaks are rounded off instead of
+clipping hard; quieter material passes unchanged.
+
 ## Output meter
 
 The level of the left and right output, from −60 dB to +6 dB, with a line at 0 dB. If the bars reach past
 the line, turn something down: the slice **Gain**, the [Glue](/kutz-docs/effects/effects/#glue) or the
 track fader in your DAW.
+
+## Settings
+
+The gear at the right end opens the settings menu:
+
+- **Documentation** opens this manual in your web browser.
+- **Updates**: **Check automatically (once a day)** (on by default) and **Check now**.
+- The version of KUTZ you are running, handy when you [report a problem](/kutz-docs/help/reporting-problems/),
+  and who made it: "Created by ant1k for MBSS".
+
+### Updates
+
+Once a day, when you open KUTZ, it asks the [KUTZ releases page](https://github.com/Antik79/kutz-releases/releases)
+whether a newer version is out. Only that question goes out: nothing about you, your computer or your music is
+sent. A test version (marked *beta*) is told about newer test versions and full releases; a full release only
+about full releases. Switch the check off under **Updates**; **Check now** asks right away and briefly shows
+"Up to date" when there is nothing new.

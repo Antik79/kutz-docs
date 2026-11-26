@@ -11,7 +11,8 @@ make with it is yours. It is not open source. If you'd like to support it, visit
 
 ### Which systems and formats are supported?
 
-Linux and Windows, 64-bit. VST3, CLAP, LV2 (Linux) and a standalone app.
+Linux and Windows (64-bit) and macOS (Apple Silicon, macOS 11+). VST3, CLAP, LV2 (Linux), Audio Unit (macOS) and a
+standalone app.
 
 ### Can I load more than one sample?
 

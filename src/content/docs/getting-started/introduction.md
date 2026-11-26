@@ -34,7 +34,8 @@ sampler.
 - **Finishes** the sound with a dub-flavoured effects rack: Crush, Tape, Dub delay, Spring and Glue, in any
   order.
 
-KUTZ runs as **VST3**, **CLAP** and **LV2** plugins and as a **standalone app**, on Linux and Windows.
+KUTZ runs as **VST3** and **CLAP** plugins, **LV2** on Linux, an **Audio Unit** on macOS, and as a **standalone
+app**, on Linux, Windows and macOS (Apple Silicon).
 
 :::note[Work in progress]
 KUTZ is still in development. Presets and the groove MIDI export are coming next; see

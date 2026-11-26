@@ -7,7 +7,7 @@ KUTZ is in testing, and reports from people actually making music with it are wh
 
 ## What to include
 
-1. **Your setup**: the KUTZ version, the plugin format (VST3, CLAP, LV2 or standalone), your DAW and its
+1. **Your setup**: the KUTZ version (at the bottom of the gear menu), the plugin format (VST3, CLAP, LV2 or standalone), your DAW and its
    version, and your operating system.
 2. **What you did**: the steps that lead to the problem, as precisely as you can.
 3. **What you expected** and **what happened instead**.
@@ -21,7 +21,6 @@ missed.
 ## Where to send it
 
 - Reach out to **Monkey Business Soundsystem** via [mbss.be](https://www.mbss.be).
-- Or contact the person who gave you your test build.
 
 ## Improving these docs
 
