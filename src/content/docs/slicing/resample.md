@@ -44,6 +44,7 @@ How long the hit lasts depends on the slice's **Trigger**:
 | **Gate** | The note is held for the slice's length, then released, so the amp release is recorded too |
 | **One-shot** | The slice plays to its end |
 | **Gate** with a loop | The slice plays through once and goes round its loop once more, then is released |
+| **One-shot** with a loop | A loop on a one-shot never ends by itself, so the recording runs to the 30-second limit. Switch the slice to Gate first. |
 
 The recording goes on until the sound has died away: it stops once everything has been silent (below
 −90 dB) for 200 ms. With the delay on, KUTZ also waits out the gap between the echoes, so no echo is cut
