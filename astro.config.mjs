@@ -45,6 +45,7 @@ export default defineConfig({
 						'slicing/slice-editor',
 						'slicing/pads-and-banks',
 						'slicing/slice-settings',
+						'slicing/resample',
 					],
 				},
 				{

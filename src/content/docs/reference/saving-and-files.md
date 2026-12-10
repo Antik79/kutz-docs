@@ -9,6 +9,8 @@ When your DAW saves its project, it saves KUTZ's complete state with it:
 
 - **The sample itself**, compressed without loss (FLAC), plus its original name and tempo
 - The slices and every per-slice setting
+- The recordings of [resampled](/kutz-docs/slicing/resample/) slices (only those a slice uses), compressed
+  without loss like the sample
 - The slicing mode and its settings, Snap and the Keys slice
 - All parameters (voice, filter, envelopes, stretch, LFOs, macros, effects)
 - Vintage settings, routings, macro names and the effects order

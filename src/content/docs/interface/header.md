@@ -1,6 +1,6 @@
 ---
 title: The header
-description: The KUTZ header bar — sample name and tempo, vintage mode, undo and redo, Load sample, Clip, the output meter and the settings menu.
+description: The KUTZ header bar — sample name and tempo, vintage mode, undo and redo, Load sample, Drive, Clip and Level, the output meter and the settings menu.
 ---
 
 ![The KUTZ header.](../../../assets/screens/header.png)
@@ -29,9 +29,9 @@ When a file can't be loaded, the reason shows here in red for five seconds, for 
 
 ## Vintage
 
-The **Vintage** switch with its **Bits** (4–12) and **Rate** (4–44.1 kHz) fields. When it is on, the sample
-plays from a low-bit, low-rate copy without smoothing. The two fields are greyed out while Vintage is off.
-See [Vintage mode](/kutz-docs/sound/vintage/).
+The **Vintage** switch with its **Bits** (4–12) and **Rate** (4–44.1 kHz) fields and its **Mix** knob. When it
+is on, the sample plays from a low-bit, low-rate copy without smoothing; Mix blends that with the clean sound.
+The fields and Mix are greyed out while Vintage is off. See [Vintage mode](/kutz-docs/sound/vintage/).
 
 ## Undo and redo
 
@@ -43,10 +43,19 @@ Two arrows. Each is lit when there is something to undo or redo; hover to see wh
 Opens a file dialog for WAV, AIFF, FLAC and OGG files. Dropping a file anywhere on the window does the
 same.
 
-## Clip
+## Drive, Clip and Level
 
-A soft clipper after the output level, off by default. When it is on, loud peaks are rounded off instead of
-clipping hard; quieter material passes unchanged.
+The output stage, the last thing the sound passes, in this order:
+
+| Control | Range | Does |
+|---|---|---|
+| **Drive** | −24 to +24 dB | How hard the sound goes into the clipper. With Clip off it is plain gain. |
+| **Clip** | On / off | A soft clipper, off by default. When it is on, loud peaks are rounded off instead of clipping hard; quieter material passes unchanged. |
+| **Level** | −24 to +6 dB | The output volume, after the clipper |
+
+Turn **Drive** up with Clip on to push the sound into the clipper for weight and grit, then bring the result
+back down with **Level**: Level doesn't change how hard it clips. Projects made before Drive existed open with
+their old level as Drive when Clip was on, so they sound the same.
 
 ## Output meter
 
@@ -59,9 +68,20 @@ track fader in your DAW.
 The gear at the right end opens the settings menu:
 
 - **Documentation** opens this manual in your web browser.
+- **Theme** chooses how KUTZ looks: **Monkey Business** (the painted jungle, the default), **FirstKlaas**
+  (brushed grey metal) or **Crimson** (deep red metal). The choice is kept for every KUTZ you open, not saved
+  in projects.
 - **Updates**: **Check automatically (once a day)** (on by default) and **Check now**.
 - The version of KUTZ you are running, handy when you [report a problem](/kutz-docs/help/reporting-problems/),
   and who made it: "Created by ant1k for MBSS".
+
+### Themes
+
+The two metal themes, next to the default Monkey Business you see in the rest of this manual:
+
+![KUTZ in the FirstKlaas theme.](../../../assets/screens/theme-firstklaas.png)
+
+![KUTZ in the Crimson theme.](../../../assets/screens/theme-crimson.png)
 
 ### Updates
 

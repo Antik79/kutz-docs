@@ -1,12 +1,33 @@
 ---
 title: Slice settings
-description: Per-slice settings in KUTZ — start, end, loop point and loop mode, gate or one-shot, choke groups, reverse, pitch, fine, gain and pan.
+description: Per-slice settings in KUTZ — start, end, loop point and loop mode, gate or one-shot, choke groups, reverse, pitch, fine, gain, pan and FX amount, for one slice, a bank or all slices.
 ---
 
 Under the pads sit the settings of the **selected slice**. Each slice keeps its own values: set the kick
 short and dry, the snare pitched down and one-shot, a hi-hat reversed.
 
 ![The selected slice's settings: a slice looping ping-pong in choke group 1, pitched down 5 semitones.](../../../assets/screens/slice-settings.png)
+
+## One slice, a bank or all slices
+
+The switch at the top right sets what a change applies to:
+
+| Option | A change goes to |
+|---|---|
+| **Slice** | The selected slice only (the default) |
+| **Bank** | Every slice in the selected slice's bank (the 16 pads you see) |
+| **All** | Every slice |
+
+With **Bank** or **All**, the value you set is given to every slice in that group: turn Pitch to −3 and
+every slice in the bank plays 3 semitones down. It is one undo step. Start, End and Loop from belong to
+each slice's own position, so they are greyed out outside **Slice**.
+
+Selecting another slice sets the switch back to **Slice**, so a later change never spreads by accident.
+
+![The switch on Bank, and a slice sending half of its sound to the effects.](../../../assets/screens/slice-scope.png)
+
+The **Resample** button next to the switch records the selected slice into a new slice: see
+[Resample](/kutz-docs/slicing/resample/).
 
 ## Position
 
@@ -65,6 +86,11 @@ Plays the slice backwards, from its end to its start. Loops play backwards too.
 | **Fine** | ±100 cents | Fine-tune |
 | **Gain** | −60 to +12 dB | Balance slices against each other |
 | **Pan** | Left 100 to Right 100 | Place a slice in the stereo field |
+| **FX** | 0–100 % | How much of the slice goes through the [effects](/kutz-docs/effects/fx-rack/). The rest passes them, dry. |
+
+**FX** is a send per slice: at 100 % (the default) the whole slice goes through the effects, at 0 % none of
+it does, so a kick can stay dry while the snare gets the delay. The effects' own **Mix** knobs still set how
+wet the effected part is.
 
 To change the pitch without changing the length, use the [cyclic stretch](/kutz-docs/sound/cyclic-stretch/)'s
 **Transpose** instead. Each slice can also have its own stretch settings.

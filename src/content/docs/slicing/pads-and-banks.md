@@ -33,6 +33,9 @@ of a classic drum machine. Each pad shows its slice number, the key that plays i
 - A pad **lights up** while its slice sounds, whether you clicked it, played the key or your DAW played the
   note.
 - Pads without a slice are dark.
+- **Right-click** a pad (or Ctrl-click on a Mac) for its menu: **Resample** records the slice into a new
+  slice, **Delete** removes a resampled slice. See [Resample](/kutz-docs/slicing/resample/).
+- A small **R** in a pad's corner marks a resampled slice.
 
 In **Keys** mode, clicking a pad also chooses the slice that the keyboard plays. See
 [Slices and Keys](/kutz-docs/playing/slices-and-keys/).

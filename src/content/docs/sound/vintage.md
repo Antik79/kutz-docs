@@ -18,10 +18,16 @@ The three controls are in the [header](/kutz-docs/interface/header/):
 | **Vintage** | | Off | Plays from the vintage copy |
 | **Bits** | 4–12 | 8 | Bit depth of the copy. Lower is noisier and grittier. |
 | **Rate** | 4–44.1 kHz | 16 kHz | Sample rate of the copy. Lower is duller and more aliased, especially when pitching up. |
+| **Mix** | 0–100 % | 100 % | Blends the clean sound with the vintage one. At 100 % you hear only the vintage copy. |
 
-Bits and Rate are greyed out while Vintage is off.
+Bits, Rate and Mix are greyed out while Vintage is off.
 
-Vintage applies to the **whole sample**, so to every slice. KUTZ makes the copy in the background when you
+**Mix** keeps the body of the clean sound under the crunch: around 50 % gives the grit without losing the
+low end. It can be [modulated](/kutz-docs/modulation/overview/), for example by velocity, so harder hits sound
+dirtier.
+
+Vintage applies to the **whole sample**, so to every slice (resampled slices included, see
+[Resample](/kutz-docs/slicing/resample/)). KUTZ makes the copy in the background when you
 switch it on or change Bits or Rate; the change is heard a moment later.
 
 ## Vintage or Crush?
