@@ -58,7 +58,8 @@ Yes. Cyclic stretch recreates the stretch of 90s hardware samplers, ring and all
 
 ### Where are the presets?
 
-They're coming in a next version. See [What's coming](/kutz-docs/reference/whats-coming/).
+KUTZ saves sounds as [kits](/kutz-docs/reference/kits/): **Save kit...** and **Open kit...** in the gear menu.
+A browser with factory sounds is coming in a next version. See [What's coming](/kutz-docs/reference/whats-coming/).
 
 ### Does KUTZ come with sounds?
 

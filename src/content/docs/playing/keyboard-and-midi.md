@@ -53,3 +53,22 @@ KUTZ responds to MIDI on **every channel**:
 
 Sustain pedal (CC 64) is not used. The global knobs can be automated from your DAW; see
 [Parameters](/kutz-docs/reference/parameters/).
+
+## MIDI learn
+
+Any knob, fader or switch can follow a MIDI controller on your hardware.
+
+1. **Right-click** the control (Ctrl-click on a Mac) and choose **Learn MIDI controller**. The control is
+   highlighted and shows a small **MIDI** tag in its corner while it waits.
+2. Move the knob or fader on your controller. The control takes that controller number from then on.
+
+The same menu offers **Cancel MIDI learn** while a control waits, and **Forget controller (CC n)** once it has one.
+Under the gear menu, **MIDI controllers** lists every learned controller with the control it moves, and has
+**Cancel MIDI learn** and **Forget all controllers**.
+
+A few controllers can't be learned because they have a fixed job: CC 0, 32 and 64 (bank select and sustain), and CC 120 to
+127 (the channel mode messages, see the table above).
+
+**Where the controllers are kept.** The controllers you learn become the default for every new KUTZ you open, and
+each project keeps its own set. So a project still works with the controllers it was made with, and a new one starts
+with yours. [Kits](/kutz-docs/reference/kits/) never carry controllers.

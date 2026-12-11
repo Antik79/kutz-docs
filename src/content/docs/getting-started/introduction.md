@@ -38,9 +38,9 @@ KUTZ runs as **VST3** and **CLAP** plugins, **LV2** on Linux, an **Audio Unit** 
 app**, on Linux, Windows and macOS (Apple Silicon).
 
 :::note[Work in progress]
-KUTZ is still in development. Presets and the groove MIDI export are coming next; see
-[What's coming](/kutz-docs/reference/whats-coming/). Until then your DAW project stores everything,
-including the sample.
+KUTZ is still in development. A browser with the factory sounds is coming next; see
+[What's coming](/kutz-docs/reference/whats-coming/). Your DAW project stores everything, including the
+sample, and you can save a sound as a [kit](/kutz-docs/reference/kits/).
 :::
 
 ## How this manual is organised

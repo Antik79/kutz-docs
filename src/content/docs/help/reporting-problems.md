@@ -7,8 +7,9 @@ KUTZ is in testing, and reports from people actually making music with it are wh
 
 ## What to include
 
-1. **Your setup**: the KUTZ version (at the bottom of the gear menu), the plugin format (VST3, CLAP, LV2 or standalone), your DAW and its
-   version, and your operating system.
+1. **Your setup**: choose **Copy system info** at the bottom of the gear menu and paste the result into your
+   message. It holds the KUTZ version, the plugin format (VST3, CLAP, LV2 or standalone), your DAW, your
+   operating system, processor, sample rate and block size.
 2. **What you did**: the steps that lead to the problem, as precisely as you can.
 3. **What you expected** and **what happened instead**.
 4. **The sample and the project**, if it's about a sound and you can share them. A short project with only

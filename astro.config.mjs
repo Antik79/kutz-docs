@@ -82,6 +82,7 @@ export default defineConfig({
 						'reference/shortcuts',
 						'reference/parameters',
 						'reference/saving-and-files',
+						'reference/kits',
 						'reference/whats-coming',
 					],
 				},

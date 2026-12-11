@@ -22,6 +22,8 @@ The buttons **A B C D** above the pads switch banks:
 A bank without slices is dimmed, but you can still pick it. Selecting a slice (in the editor, the overview
 strip or from a note) shows its bank.
 
+![The bank row: the banks A to D, the Drag MIDI handle and the Save MIDI... button.](../../../assets/screens/bank-row.png)
+
 ## The pads
 
 Pad **1** is at the **bottom left** and the numbers run left to right, row by row, upwards, like the pads
@@ -41,3 +43,26 @@ In **Keys** mode, clicking a pad also chooses the slice that the keyboard plays.
 [Slices and Keys](/kutz-docs/playing/slices-and-keys/).
 
 ![Grid at 1/32 makes 64 slices: bank B shows slices 17 to 32.](../../../assets/screens/pads-bank-b.png)
+
+## Groove MIDI export
+
+Next to the banks, **Drag MIDI** and **Save MIDI...** turn the sliced loop into a MIDI clip: one note per
+slice, so the loop plays back the way it was cut, at any song tempo, ready to rearrange in your DAW.
+
+- **Drag MIDI**: drag the handle into your DAW's timeline or a MIDI track.
+- **Save MIDI...**: writes the same file where you choose, for hosts that don't accept a drag out of a plugin. KUTZ
+  remembers the folder.
+
+Both are greyed out until a sample is loaded ("Load a sample to export its groove").
+
+The file:
+
+- is a MIDI **format 0** file at **960 PPQ**, with a track named KUTZ;
+- uses the **sample's tempo**, or 120 BPM when KUTZ has none;
+- has one note for each slice of the loaded sample, on the key that plays it in **Slices** mode (see the table above),
+  at the slice's position and length in the sample;
+- leaves out [resampled](/kutz-docs/slicing/resample/) slices, which are not part of the loop, and any note
+  that would fall above key 127.
+
+In **Keys** mode, every key plays the one selected slice, so switch KUTZ to **Slices** to hear the loop replay
+(see [Slices and Keys](/kutz-docs/playing/slices-and-keys/)).

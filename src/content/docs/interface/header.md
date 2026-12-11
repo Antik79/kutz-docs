@@ -67,13 +67,23 @@ track fader in your DAW.
 
 The gear at the right end opens the settings menu:
 
+- **Save kit...** and **Open kit...** write and read the whole instrument as a `.kutz` file. See [Kits](/kutz-docs/reference/kits/).
 - **Documentation** opens this manual in your web browser.
 - **Theme** chooses how KUTZ looks: **Monkey Business** (the painted jungle, the default), **FirstKlaas**
   (brushed grey metal) or **Crimson** (deep red metal). The choice is kept for every KUTZ you open, not saved
   in projects.
+- **Interface size** sets the window size to a fixed percentage, from 60 % to 200 % of the base size, the same
+  scale you change by dragging the window's corner. The current size is ticked. It is saved in your project.
+- **Animated displays** (ticked by default) turns the moving displays on or off for every KUTZ you open. Off
+  stops the output meter, the playheads, the lights on pads and keys and the live modulation rings, which saves
+  processor power on a small machine. The sound is not affected.
+- **MIDI controllers** lists the controllers you have learned and lets you cancel a learn in progress or forget
+  them all. See [MIDI learn](/kutz-docs/playing/keyboard-and-midi/#midi-learn).
 - **Updates**: **Check automatically (once a day)** (on by default) and **Check now**.
-- The version of KUTZ you are running, handy when you [report a problem](/kutz-docs/help/reporting-problems/),
-  and who made it: "Created by ant1k for MBSS".
+- The version of KUTZ you are running, handy when you [report a problem](/kutz-docs/help/reporting-problems/).
+- **Copy system info** puts the version, plugin format, host, operating system, processor, sample rate and block
+  size on the clipboard, to paste into a problem report.
+- Who made it: "Created by ant1k for MBSS".
 
 ### Themes
 
