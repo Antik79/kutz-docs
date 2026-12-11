@@ -47,6 +47,9 @@ into self-oscillation without blowing up.
 When you change the Time or the song tempo, the delay glides to the new time like a tape machine, with a
 pitch bend in the echoes. Without a song tempo (the standalone app) it follows 120 BPM.
 
+The longest echo is 4 seconds: when the Time is longer than that at the current tempo (8/1 at 120 BPM would be 16),
+the echo plays 4 seconds and the Time label reads "Time 4 s max".
+
 :::tip[Delay throws]
 Turn Feedback to around 90–110 %, then automate **Mix** (or the **Dub** macro) up for a beat and back down.
 Push Feedback past 100 % and ride the Tone for that classic sound-system squeal.
