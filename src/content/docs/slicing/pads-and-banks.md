@@ -53,7 +53,8 @@ slice, so the loop plays back the way it was cut, at any song tempo, ready to re
 - **Save MIDI...**: writes the same file where you choose, for hosts that don't accept a drag out of a plugin. KUTZ
   remembers the folder.
 
-Both are greyed out until a sample is loaded ("Load a sample to export its groove").
+Both are greyed out until a sample is loaded ("Load a sample to export its groove"). If a file cannot be written,
+the header shows the file name and the reason (for example "no permission") for five seconds.
 
 The file:
 

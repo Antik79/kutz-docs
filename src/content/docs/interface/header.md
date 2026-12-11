@@ -76,7 +76,8 @@ The gear at the right end opens the settings menu:
   scale you change by dragging the window's corner. The current size is ticked. It is saved in your project.
 - **Animated displays** (ticked by default) turns the moving displays on or off for every KUTZ you open. Off
   stops the output meter, the playheads, the lights on pads and keys and the live modulation rings, which saves
-  processor power on a small machine. The sound is not affected.
+  processor power on a small machine; they stay at rest (the meter empty, no lit pads or keys, no playheads). The
+  sound is not affected.
 - **MIDI controllers** lists the controllers you have learned and lets you cancel a learn in progress or forget
   them all. See [MIDI learn](/kutz-docs/playing/keyboard-and-midi/#midi-learn).
 - **Updates**: **Check automatically (once a day)** (on by default) and **Check now**.
