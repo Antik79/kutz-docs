@@ -22,8 +22,8 @@ out of a plugin doesn't work.
 
 ## Releases
 
-The first public release will be published on the
-[KUTZ releases page](https://github.com/Antik79/kutz-releases/releases). Follow
+New versions are published on the [KUTZ releases page](https://github.com/Antik79/kutz-releases/releases), and
+KUTZ tells you itself when one is out (see [Updates](/kutz-docs/interface/header/#updates)). Follow
 [mbss.be](https://www.mbss.be) for news.
 
 This manual follows the current build: pages are updated as features land.
