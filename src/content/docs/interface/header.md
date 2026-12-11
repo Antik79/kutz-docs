@@ -67,8 +67,8 @@ track fader in your DAW.
 
 The gear at the right end opens the settings menu:
 
-- **Save kit...** and **Open kit...** write and read the whole instrument as a `.kutz` file. See [Kits](/kutz-docs/reference/kits/).
 - **Documentation** opens this manual in your web browser.
+- **Save kit...** and **Open kit...** write and read the whole instrument as a `.kutz` file. See [Kits](/kutz-docs/reference/kits/).
 - **Theme** chooses how KUTZ looks: **Monkey Business** (the painted jungle, the default), **FirstKlaas**
   (brushed grey metal) or **Crimson** (deep red metal). The choice is kept for every KUTZ you open, not saved
   in projects.

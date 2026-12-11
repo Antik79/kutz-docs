@@ -36,6 +36,9 @@ may want it back.
 
 If the file is not a KUTZ kit, KUTZ tells you in red in the header and nothing changes.
 
+A kit made by a **newer KUTZ** still opens, with everything this version understands. The header then says
+"Made with KUTZ <version>: update KUTZ for everything in it", with the version that made the kit.
+
 ## What a kit doesn't store
 
 A kit keeps the sample itself, not where it came from: the path of the original audio file is not stored.

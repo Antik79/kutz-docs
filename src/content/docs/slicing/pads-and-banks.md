@@ -57,7 +57,9 @@ Both are greyed out until a sample is loaded ("Load a sample to export its groov
 
 The file:
 
-- is a MIDI **format 0** file at **960 PPQ**, with a track named KUTZ;
+- is a MIDI **format 0** file at **960 PPQ**, with a track named "KUTZ" followed by the sample's name;
+- is suggested the name **sample name, tempo, "BPM"**, for example `Break 170 BPM.mid`. A sample without a name
+  gives "groove", and the tempo is left out when KUTZ has none;
 - uses the **sample's tempo**, or 120 BPM when KUTZ has none;
 - has one note for each slice of the loaded sample, on the key that plays it in **Slices** mode (see the table above),
   at the slice's position and length in the sample;
