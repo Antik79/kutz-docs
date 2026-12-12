@@ -24,6 +24,10 @@ KUTZ guesses the tempo when you load a file (see
 [Loading samples](/kutz-docs/slicing/loading-samples/#tempo)). It is used for **Grid** slicing and for
 **Fit to tempo** in the [cyclic stretch](/kutz-docs/sound/cyclic-stretch/).
 
+**Double-click the tempo to type it**, for example `174` or `93.5`, and press <kbd>Enter</kbd>. KUTZ keeps it
+between 20 and 300 BPM; `0` makes it unknown. Without a tempo the field reads **Set BPM**. In Grid mode the
+slices follow a new tempo at once, and the change is one undo step.
+
 When a file can't be loaded, the reason shows here in red for five seconds, for example
 "Samples longer than 10 minutes are not supported".
 

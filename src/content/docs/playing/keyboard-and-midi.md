@@ -32,9 +32,6 @@ Many DAWs keep some keys for their own shortcuts, so not every key may reach KUT
 them all. Keys never play while you're typing in a value field.
 :::
 
-With the [break](/kutz-docs/playing/break/) on, the octave below the slice keys (C2 to G2) plays the break's
-moves instead of slices.
-
 ## Pads
 
 Click and hold a pad to play its slice. See [Pads and banks](/kutz-docs/slicing/pads-and-banks/).

@@ -50,7 +50,7 @@ export default defineConfig({
 				},
 				{
 					label: 'Playing',
-					items: ['playing/slices-and-keys', 'playing/break', 'playing/keyboard-and-midi'],
+					items: ['playing/slices-and-keys', 'playing/keyboard-and-midi'],
 				},
 				{
 					label: 'Sound',

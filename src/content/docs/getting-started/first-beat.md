@@ -80,15 +80,8 @@ Open the **Macros** tab at the bottom. A new KUTZ comes with four macros already
 
 Turn **Dub** up and play. Automate it in your DAW for delay throws.
 
-## 7. Let it play by itself
-
-You don't have to play the slices. Open the **Break** view (the **Slice | Break** switch above the waveform)
-and switch **Break** on: the break plays in time with your DAW, and you can hold keys **C2 to G2** for stutters,
-half time and tape stop. Drag it into your project as MIDI or audio. See [The break](/kutz-docs/playing/break/).
-
 ## Next
 
 - [The interface](/kutz-docs/interface/overview/): a tour of every panel.
-- [The break](/kutz-docs/playing/break/): a self-playing break with performance moves.
 - [Slices and Keys](/kutz-docs/playing/slices-and-keys/): play one slice across the keyboard.
 - [Modulation](/kutz-docs/modulation/overview/): drag an LFO onto the cutoff.
