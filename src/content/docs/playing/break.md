@@ -113,7 +113,7 @@ stays as it is.
 
 On the screen, the eight buttons under **Moves** play all the moves, in the order of their keys: Shuffle, Stutter
 1/8, 1/16, 1/32, Reverse, Half time, Skip and Tape stop. A move that depends on a chance (**Shuffle**, **Reverse**
-and **Skip**) is dimmed and does nothing while its knob is at 0 %; its tooltip says which knob to turn up. The move
+and **Skip**) is dimmed and does nothing while its knob is at 0 %; its tooltip says which knob to turn up. A move you had latched is released when its knob goes to 0 %, and stays off when you turn the knob up again. The move
 keys work as they always did.
 
 - **Click and hold** a button to hold the move; let go to release it.
