@@ -101,10 +101,11 @@ edited.
 | **Skip** | Drops hits, as many as the Skip knob says |
 | **Tape stop** | Slows the break to a halt over one beat, then stays silent until you release it |
 
-Moves land on your song's grid. A stutter restarts the hit at once, then repeats on the song's 1/8, 1/16 or
-1/32, and Half time starts from the 16th that is playing, so a move you press a little early or late, or latch
-with the mouse, stays in time with the rest of your song. Shuffle and Reverse from the keys give the same order
-at the same place on every pass, and the stored pattern stays as it is.
+Moves land on your song's 16th grid, so a move you latch with the mouse stays in time with the rest of your song.
+A stutter restarts the hit at once, then repeats on the song's 1/8, 1/16 or 1/32. Half time starts from the 16th
+you press it in: pressed noticeably early, it starts from that earlier 16th, not from the beat you were aiming at.
+Shuffle and Reverse from the keys give the same order at the same place on every pass, and the stored pattern
+stays as it is.
 
 On the screen, the buttons under **Moves** play the six moves that don't need a key: Stutter 1/8, 1/16, 1/32,
 Half time, Skip and Tape stop.
@@ -150,9 +151,11 @@ timeline. Both stay dimmed until the break has a pattern, and their tooltips say
 - **Drag MIDI** writes the stored pattern as a MIDI clip: one note per hit, on the slice's key, with the swing
   written in, all at velocity 127. A reversed hit is written as a plain note, because MIDI can't say
   "backwards". The clip carries the tempo the break plays at.
-- **Drag audio** renders the break to an audio loop, **exactly one pass long**, as you hear it: with the moves
-  you have **latched** (moves you are only holding are not in it), swing, and the **Drive**, **Clip** and
-  **Level** in the header. The ringing of delay and reverb at the end is wrapped onto the start, so the file
+- **Drag audio** renders the break to an audio loop, **exactly one pass long**, with swing and the **Drive**,
+  **Clip** and **Level** in the header. The moves you have **latched** are in it, applied from the pattern's first
+  step (moves you are only holding are not in it). So a move you latched in the middle of the pattern can sound
+  different in the file: a latched Stutter repeats the slice that was playing when you latched it, while the file
+  repeats the slice of step 1, and a latched Half time starts at step 1 in the file. The ringing of delay and reverb at the end is wrapped onto the start, so the file
   loops without a gap. It uses the tempo of your host when it has played, otherwise the sample's tempo.
   Rendering takes a moment at the start of the drag.
 
