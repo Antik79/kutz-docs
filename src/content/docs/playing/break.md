@@ -72,6 +72,10 @@ Under **Edit the pattern**:
 - **Reverse** flips unlocked hits backwards.
 - **Original** goes back to the break as sliced, without edits or locks.
 
+**Shuffle** and **Reverse** are dimmed while their knob is at 0 %, because they would change nothing; their
+tooltips say *Turn up the Shuffle amount first* or *Turn up the Reverse chance first*. They light up again as soon
+as the knob (or your DAW's automation) moves off 0.
+
 These change the stored pattern, so they are saved with the project and each is one undo step.
 
 ### The four knobs
@@ -107,8 +111,10 @@ you press it in: pressed noticeably early, it starts from that earlier 16th, not
 Shuffle and Reverse from the keys give the same order at the same place on every pass, and the stored pattern
 stays as it is.
 
-On the screen, the buttons under **Moves** play the six moves that don't need a key: Stutter 1/8, 1/16, 1/32,
-Half time, Skip and Tape stop.
+On the screen, the eight buttons under **Moves** play all the moves, in the order of their keys: Shuffle, Stutter
+1/8, 1/16, 1/32, Reverse, Half time, Skip and Tape stop. A move that depends on a chance (**Shuffle**, **Reverse**
+and **Skip**) is dimmed and does nothing while its knob is at 0 %; its tooltip says which knob to turn up. The move
+keys work as they always did.
 
 - **Click and hold** a button to hold the move; let go to release it.
 - **Shift-click** a button to latch the move. It stays on until you Shift-click it again. A latched move shows

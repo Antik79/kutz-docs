@@ -40,7 +40,7 @@ Now program a pattern in your DAW with these notes, or play it in live.
 
 If a hit was missed or split in two:
 
-- Turn the **Sensitivity** knob (next to the slicing mode) up to find more, quieter hits, or down for fewer.
+- Move the **Sensitivity** slider (under the slicing mode) up to find more, quieter hits, or down for fewer.
 - Or switch to **Grid** and pick **1/8** or **1/16** to cut the loop into equal steps at its tempo.
 - Or fine-tune by hand: drag the **START** and **END** flags in the slice editor, double-click to add a
   marker, right-click a marker in the overview strip to remove it.

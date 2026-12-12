@@ -11,7 +11,7 @@ KUTZ makes up to **64 slices**.
 KUTZ listens for the **hits** in the sample (the start of each drum, note or syllable) and starts a slice at
 each one. This is the default, and the best choice for breaks and one-shot hits.
 
-![Transient mode with the Sensitivity knob.](../../../assets/screens/slicing-transient.png)
+![Transient mode with the Sensitivity slider.](../../../assets/screens/slicing-transient.png)
 
 **Sensitivity** (0–100 %, default 50 %) sets how much a hit has to stand out:
 
@@ -19,7 +19,7 @@ each one. This is the default, and the best choice for breaks and one-shot hits.
 - **Lower** keeps only the strongest hits: kicks and snares.
 
 Slices are always at least 50 ms long, and when there are more than 64 hits, the strongest 64 are kept. The
-slices update as you turn the knob.
+slices update as you drag the slider. Double-click it to go back to 50 %.
 
 ## Grid
 

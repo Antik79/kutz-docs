@@ -19,8 +19,8 @@ Everything about cutting and triggering:
 
 - **Slices | Keys** at the top right of the panel switches the
   [play mode](/kutz-docs/playing/slices-and-keys/).
-- **Transient | Grid | Manual** chooses how the sample is cut, with the **Sensitivity** knob (Transient)
-  or the grid **division** (Grid) beside it. See [Slicing modes](/kutz-docs/slicing/slicing-modes/).
+- **Transient | Grid | Manual** chooses how the sample is cut. The row under it holds the **Sensitivity** slider (Transient) or
+  the grid **division** (Grid); in Manual it stays empty. See [Slicing modes](/kutz-docs/slicing/slicing-modes/).
 - **A B C D** switch between the four [pad banks](/kutz-docs/slicing/pads-and-banks/).
 - The **16 pads** play and select slices.
 - Under the pads, the **selected slice's settings**: Start, End, Loop from, loop mode, trigger, choke,
