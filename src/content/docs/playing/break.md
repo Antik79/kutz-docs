@@ -9,6 +9,19 @@ time, tape stop and more), edit its pattern, and drag the result into your proje
 
 ![The Break view: the pattern as steps, the moves, the edit buttons and the four break knobs.](../../../assets/screens/break.png)
 
+## In your DAW, in short
+
+1. Put KUTZ on an instrument track and load a break. Its tempo must be known (see below).
+2. Switch the **Break** on and press play in your DAW. The break plays by itself, locked to your project's
+   tempo and position; no MIDI clip is needed. Your DAW's transport is its play button.
+3. Draw notes on **C2 to G2** in the track's MIDI clip (or play them live) to hold the moves at the moments you
+   want, for example a long D2 at the end of bar 4 for a stutter fill. See [Moves from the keys](#moves-from-the-keys).
+4. Notes from **C3** up still play the slices, on top of the break.
+5. Automate the **Break** switch and the four knobs (Swing, Shuffle, Reverse, Skip), or put them on a
+   controller with MIDI learn. See [The four knobs](#the-four-knobs).
+6. The pattern you edit in the view is saved with your project. To take it out of KUTZ, drag it into your
+   DAW as MIDI or audio: see [Drag out](#drag-out).
+
 ## Open the Break view
 
 The big panel at the right of the pads has a switch at its top right: **Slice | Break**. Click **Break** to
